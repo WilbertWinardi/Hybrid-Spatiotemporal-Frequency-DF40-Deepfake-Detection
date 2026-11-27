@@ -1,8 +1,8 @@
-# Hybrid Deepfake Video Detection: Spatio-Temporal + Frequency-Domain Fusion
+# Hybrid Deepfake Video Detection: SpatioTemporal-Domain+ Frequency-Domain Fusion
 
 Implementation of the hybrid deepfake detector evaluated in the thesis
-*"Deepfake Video Detection: A Comparative Analysis between
-Spatio-Temporal Learning and Frequency Domain Analysis."* The model fuses
+*"Tackling DF40 Deepfakes with
+Spatiotemporal-Frequency."* The model fuses
 an **R(2+1)D-18** spatio-temporal branch with an **F3Net FAD**
 frequency-domain branch through a **2D gated adaptive fusion** module, and
 is evaluated for cross-manipulation and cross-domain generalization on
