@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepfake-hybrid-detection"
+version = "1.0.0"
+description = "Hybrid spatio-temporal (R(2+1)D) + frequency-domain (F3Net-FAD) deepfake video detector."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

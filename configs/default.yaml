@@ -1,0 +1,27 @@
+# Default configuration for the Hybrid (R(2+1)D + F3Net-FAD) experiment,
+# Phase 2 — matches the hyperparameters used to produce the results
+# reported in the accompanying thesis. Override any field via CLI flags
+
+model_name: hybrid
+training_phase: 2
+
+image_root: ./data/deepfakes_detection_datasets
+json_dir: ./data/dataset_json_update
+checkpoint_dir: ./checkpoints
+
+num_frames: 16
+image_size: 256
+batch_size: 16
+num_epochs: 25
+learning_rate: 0.0002
+weight_decay: 0.0001
+accumulation_steps: 2
+num_workers: 2
+seed: 42
+
+# Stage 1: fusion head only (backbones frozen).
+# Stage 2: fusion head + last backbone blocks unfrozen, at 0.1x lr.
+stage_epochs:
+  1: 5
+  2: 20
+early_stopping_patience: 5

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Data & experiment artifacts
+/data/
+checkpoints/
+external/*.py
+external/*.pth
+pretrained/
+!external/README.md
+*.pth
+*.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Pytest
+.pytest_cache/
